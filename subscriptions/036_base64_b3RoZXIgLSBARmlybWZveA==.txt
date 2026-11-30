@@ -23,7 +23,7 @@ hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obf
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@18.143.176.12:443?insecure=1&sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20HYSTERIA2%20%7C%2018.143.176.12%3A443
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.35.19.113:443?insecure=1&sni=www.bing.com&pinSHA256=89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20HYSTERIA2%20%7C%203.35.19.113%3A443
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@der.substituteme.space:443?security=tls&insecure=0&sni=der.substituteme.space#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20HYSTERIA2%20%7C%20der.substituteme.space%3A443
-hysteria2://81f705b5-9039-4adf-8671-783095bba0e8@nl1.nuvoryxdata.com:443?sni=nl1.nuvoryxdata.com&security=tls#Unknown%20%7C%20HYSTERIA2%20%7C%20nl1.nuvoryxdata.com%3A443
+hysteria2://81f705b5-9039-4adf-8671-783095bba0e8@nl1.nuvoryxdata.com:443?sni=nl1.nuvoryxdata.com&security=tls#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20HYSTERIA2%20%7C%20nl1.nuvoryxdata.com%3A443
 hysteria2://8674df07-56b3-43ea-b687-aef2b1a20137@31.76.22.210:443/?insecure=1&sni=crt.ultimagamest.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20HYSTERIA2%20%7C%2031.76.22.210%3A443
 hysteria2://8674df07-56b3-43ea-b687-aef2b1a20137@31.76.22.210:443?insecure=1&sni=crt.ultimagamest.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20HYSTERIA2%20%7C%2031.76.22.210%3A443
 hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?insecure=1&sni=szqbx-ru-77dc.my-fade.cloud#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20HYSTERIA2%20%7C%20136.148.83.69%3A443
@@ -36,7 +36,7 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337/?insecure=1&sni=127.0.0.1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20128.254.186.82%3A13337
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1&sni=mother-earth.fyi&security=tls#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20uk-tube-01.stre4m.net%3A13337
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20uk-tube-01.stre4m.net%3A13337
-hysteria2://AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT@nemazu.grandserver8.ir:8445?security=tls&obfs=salamander&obfs-password=5wnhum8v8a5f8m9z&insecure=0&sni=donige.grandserver8.ir#Unknown%20%7C%20HYSTERIA2%20%7C%20nemazu.grandserver8.ir%3A8445
+hysteria2://AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT@nemazu.grandserver8.ir:8445?security=tls&obfs=salamander&obfs-password=5wnhum8v8a5f8m9z&insecure=0&sni=donige.grandserver8.ir#%F0%9F%87%A8%F0%9F%87%BE%20Cyprus%20%7C%20HYSTERIA2%20%7C%20nemazu.grandserver8.ir%3A8445
 hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443/?insecure=1&sni=fin14qr.wwwinternetvideo.click#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20HYSTERIA2%20%7C%20fin14qr.wwwinternetvideo.click%3A443
 hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20HYSTERIA2%20%7C%20fin14qr.wwwinternetvideo.click%3A443
 hysteria2://BWAFlp8g53@72.56.102.31:443/?insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20HYSTERIA2%20%7C%2072.56.102.31%3A443
