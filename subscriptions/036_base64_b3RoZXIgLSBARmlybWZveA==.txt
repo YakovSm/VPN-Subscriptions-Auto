@@ -29,8 +29,8 @@ hysteria2://8ea3b839-a364-4402-992d-aa6b5d3d2166@48.102.214.173:4444?sni=fl1.edg
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20128.254.186.38%3A13337
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20128.254.186.57%3A13337
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?alpn=h3&insecure=1&security=tls&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20uk-tube-01.stre4m.net%3A13337
-hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443/?insecure=1&sni=fin14qr.wwwinternetvideo.click#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20HYSTERIA2%20%7C%20fin14qr.wwwinternetvideo.click%3A443
-hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20HYSTERIA2%20%7C%20fin14qr.wwwinternetvideo.click%3A443
+hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443/?insecure=1&sni=fin14qr.wwwinternetvideo.click#Unknown%20%7C%20HYSTERIA2%20%7C%20fin14qr.wwwinternetvideo.click%3A443
+hysteria2://BPvdjudCGodsF67hRP3xgBYvcKp48coTsh6ANydLhQs=@fin14qr.wwwinternetvideo.click:443?insecure=1&sni=fin14qr.wwwinternetvideo.click#Unknown%20%7C%20HYSTERIA2%20%7C%20fin14qr.wwwinternetvideo.click%3A443
 hysteria2://BWAFlp8g53@72.56.102.31:443/?insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20HYSTERIA2%20%7C%2072.56.102.31%3A443
 hysteria2://BWAFlp8g53@72.56.102.31:443?insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20HYSTERIA2%20%7C%2072.56.102.31%3A443
 hysteria2://BWAFlp8g53@hys28.wba-pn.ru:443/?insecure=1#Unknown%20%7C%20HYSTERIA2%20%7C%20hys28.wba-pn.ru%3A443
