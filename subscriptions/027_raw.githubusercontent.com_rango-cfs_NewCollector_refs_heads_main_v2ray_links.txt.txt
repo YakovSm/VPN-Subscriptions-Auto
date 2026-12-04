@@ -1,1 +1,1 @@
-vless://a35c508f-4d5d-4531-842e-6e9d43c762c0@179.253.80.175:4443?mode=auto&path=%2Fapi%2Fv1%2Fsync%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=swo2.nexfile.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20VLESS%20%7C%20179.253.80.175%3A4443
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%7C%20VLESS%20%7C%2066.163.113.9%3A443
