@@ -2,7 +2,6 @@ hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@71ba5d89-tpneo0-trpvht-1ey07.sg
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?insecure=1&sni=128.254.186.163#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20128.254.186.163%3A13337
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%253a#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20HYSTERIA2%20%7C%20103.115.109.49%3A443
 hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=www.bing.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20HYSTERIA2%20%7C%2062.210.7.139%3A60111
-vless://0314428a-6fe4-4f90-ab0e-559ac1f8a190@168.110.21.56:18461?security=none&type=tcp&packetEncoding=none#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20VLESS%20%7C%20168.110.21.56%3A18461
 vless://18535741-e8b3-4b43-9348-785b55936751@57.129.41.216:80?security=none&type=ws&path=%2Fvless%2F&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%2057.129.41.216%3A80
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&type=ws&path=%2F&packetEncoding=xudp#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20VLESS%20%7C%20152.69.226.63%3A25555
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@45.86.158.168:443?security=reality&type=tcp&packetEncoding=xudp&sni=8d3887t.nl20.h1clayd.shop&fp=firefox&sid=3c32e1d148f1b29c&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%2045.86.158.168%3A443
