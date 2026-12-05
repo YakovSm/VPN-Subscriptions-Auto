@@ -72,7 +72,6 @@ trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?security=tls&sni
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@91.99.169.165:8443?security=tls&sni=hkk-2-8hhh.ccc3cosmo.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TROJAN%20%7C%2091.99.169.165%3A8443
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@eukhost.com:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top#Unknown%20%7C%20TROJAN%20%7C%20eukhost.com%3A443
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@t2w2t2w2.bpca2026.top:443?security=tls&sni=t2w2t2w2.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20TROJAN%20%7C%20t2w2t2w2.bpca2026.top%3A443
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?security=tls&sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20TROJAN%20%7C%20zhilegelian444.bpca2026.top%3A443
 trojan://9498f3a0-2992-11ee-a4c7-1239d0255272@fr.test3.net:443?security=tls&sni=zula.ir#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TROJAN%20%7C%20fr.test3.net%3A443
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcitygovernment.com.ua:8443?security=tls#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TROJAN%20%7C%20official.seoulcitygovernment.com.ua%3A8443
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcityhall.com.ua:2053?security=tls#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TROJAN%20%7C%20official.seoulcityhall.com.ua%3A2053
