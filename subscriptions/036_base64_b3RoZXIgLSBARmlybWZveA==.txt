@@ -54,8 +54,8 @@ hysteria2://EkF2Yw0Lc7@72.56.16.243:443/?insecure=1&sni=hys34.wba-pn.ru#%F0%9F%8
 hysteria2://EkF2Yw0Lc7@72.56.16.243:443?insecure=1&sni=hys34.wba-pn.ru#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20HYSTERIA2%20%7C%2072.56.16.243%3A443
 hysteria2://EkF2Yw0Lc7@hys34.wba-pn.ru:443/?insecure=1&sni=hys34.wba-pn.ru#Unknown%20%7C%20HYSTERIA2%20%7C%20hys34.wba-pn.ru%3A443
 hysteria2://EkF2Yw0Lc7@hys34.wba-pn.ru:443?insecure=1&sni=hys34.wba-pn.ru#Unknown%20%7C%20HYSTERIA2%20%7C%20hys34.wba-pn.ru%3A443
-hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia2.unlimited-access.ru:443/?sni=hy2-latvia2.unlimited-access.ru#Unknown%20%7C%20HYSTERIA2%20%7C%20hy2-latvia2.unlimited-access.ru%3A443
-hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia2.unlimited-access.ru:443?sni=hy2-latvia2.unlimited-access.ru#Unknown%20%7C%20HYSTERIA2%20%7C%20hy2-latvia2.unlimited-access.ru%3A443
+hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia2.unlimited-access.ru:443/?sni=hy2-latvia2.unlimited-access.ru#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%7C%20HYSTERIA2%20%7C%20hy2-latvia2.unlimited-access.ru%3A443
+hysteria2://GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_@hy2-latvia2.unlimited-access.ru:443?sni=hy2-latvia2.unlimited-access.ru#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%7C%20HYSTERIA2%20%7C%20hy2-latvia2.unlimited-access.ru%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20HYSTERIA2%20%7C%20103.115.109.49%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@15.223.183.81:443/?insecure=1&sni=t.me#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%7C%20HYSTERIA2%20%7C%2015.223.183.81%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@15.223.183.81:443?insecure=1&sni=t.me#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%7C%20HYSTERIA2%20%7C%2015.223.183.81%3A443
