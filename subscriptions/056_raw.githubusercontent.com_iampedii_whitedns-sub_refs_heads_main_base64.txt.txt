@@ -7,6 +7,7 @@ hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1#%F0%9F%87%AF%F0%
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20HYSTERIA2%20%7C%20129.225.181.46%3A8443
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20HYSTERIA2%20%7C%20129.225.181.46%3A8443
 hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&sni=49.12.106.247#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20HYSTERIA2%20%7C%2049.12.106.247%3A8443
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TROJAN%20%7C%20v.bitfabric.cam%3A2083
 trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?sni=v2.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TROJAN%20%7C%2077.216.141.104%3A2083
 trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=173.234.15.84&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20173.234.15.84%3A48994
 trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20173.234.15.84%3A48994
