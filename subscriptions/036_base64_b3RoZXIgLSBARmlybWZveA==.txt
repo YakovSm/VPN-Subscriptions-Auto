@@ -130,7 +130,7 @@ hysteria2://capadm541bb988:9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444/?insecur
 hysteria2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8444/?insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&sni=vpn.local#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20HYSTERIA2%20%7C%20212.227.235.66%3A8444
 hysteria2://capadma26f24cf:FJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444/?insecure=1&obfs=salamander&obfs-password=4ZK10qYjPHLxpNwQ&sni=vpn.local#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20HYSTERIA2%20%7C%2051.77.217.70%3A8444
 hysteria2://cdbba358-d0aa-4177-b21c-a5fa7f3eefa5@dea1.xn--9kq85xcu6b.com:65534/?insecure=1&sni=mirror.dogado.de#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20HYSTERIA2%20%7C%20dea1.xn--9kq85xcu6b.com%3A65534
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20HYSTERIA2%20%7C%20promo.betust.net%3A443
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?insecure=1#Unknown%20%7C%20HYSTERIA2%20%7C%20promo.betust.net%3A443
 hysteria2://dongtaiwang.com@142.249.37.90:44356/?sni=hy2.561891.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20HYSTERIA2%20%7C%20142.249.37.90%3A44356
 hysteria2://dongtaiwang.com@142.249.37.90:44356?sni=hy2.561891.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20HYSTERIA2%20%7C%20142.249.37.90%3A44356
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::10:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20HYSTERIA2%20%7C%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A10%5D%3A22000
