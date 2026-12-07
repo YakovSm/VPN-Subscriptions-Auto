@@ -39,6 +39,7 @@ vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%20159.195.207.238%3A49313
 vless://855c7aaa-e7d6-463e-971e-d36032744428@159.195.207.238:49313?security=none&type=tcp&sni=159.195.207.238#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%20159.195.207.238%3A49313
 vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@cloudflare-dns.com:2095?security=none&type=ws&path=%2F&host=openapi.letmeshow.dpdns.org#Unknown%20%7C%20VLESS%20%7C%20cloudflare-dns.com%3A2095
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@www.fbi.gov:2095?security=none&type=ws&path=%2F&host=openapi.letmeshow.dpdns.org#Unknown%20%7C%20VLESS%20%7C%20www.fbi.gov%3A2095
 vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?security=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20VLESS%20%7C%20xinxuanx.duckdns.org%3A58
 vless://9eb74f46-a4d2-4776-8298-35b6dbb218e4@37.156.46.245:29004?security=tls&type=xhttp&host=chtls.timingsupport.ir&sni=chtls.timingsupport.ir&fp=firefox&mode=auto#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20VLESS%20%7C%2037.156.46.245%3A29004
 vless://9eb74f46-a4d2-4776-8298-35b6dbb218e4@ch4.timingsupport.ir:29004?security=tls&type=xhttp&host=chtls.timingsupport.ir&sni=chtls.timingsupport.ir&fp=firefox&mode=auto#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%7C%20VLESS%20%7C%20ch4.timingsupport.ir%3A29004
