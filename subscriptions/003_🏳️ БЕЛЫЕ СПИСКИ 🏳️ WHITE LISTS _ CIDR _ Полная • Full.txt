@@ -1,6 +1,6 @@
 hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&sni=work.sywl2live.us&alpn=h3&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20HYSTERIA2%20%7C%2046.8.210.117%3A14231
 hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@vpn.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&alpn=h3#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20HYSTERIA2%20%7C%20vpn.line.sdcsduhsdhfgsdf.ru%3A443
-hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&alpn=h3#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20HYSTERIA2%20%7C%20vpn2.line.sdcsduhsdhfgsdf.ru%3A443
+hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&alpn=h3#Unknown%20%7C%20HYSTERIA2%20%7C%20vpn2.line.sdcsduhsdhfgsdf.ru%3A443
 trojan://7_zA8kGLasFtdRx_mLaHMX9yJgKrtKLd@185.86.145.251:11488?security=tls&sni=nownl.cishosts.org&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.86.145.251%3A11488
 trojan://7_zA8kGLasFtdRx_mLaHMX9yJgKrtKLd@185.86.145.251:11488?security=tls&sni=nownl.cishosts.org&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.86.145.251%3A11488
 trojan://7_zA8kGLasFtdRx_mLaHMX9yJgKrtKLd@185.86.145.251:11488?security=tls&sni=nownl.cishosts.org&alpn=h2%2Chttp%2F1.1&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.86.145.251%3A11488
