@@ -87,6 +87,7 @@ trojan://O4O8.Ew+ujFX6GJBQ=xQr.heGwux0GYHqk@207.126.167.150:443?security=tls&sni
 trojan://OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=@192.236.151.43:443?security=tls#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TROJAN%20%7C%20192.236.151.43%3A443
 trojan://SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ@219.76.13.181:443?security=tls&sni=arbettp.freetrade.link#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20TROJAN%20%7C%20219.76.13.181%3A443
 trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-fr2.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TROJAN%20%7C%20starlink-fr2.251313.xyz%3A443
+trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp5.1card.cc:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20TROJAN%20%7C%20starlink-jp5.1card.cc%3A443
 trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-sg8.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20starlink-sg8.6send.com%3A443
 trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-us7.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TROJAN%20%7C%20starlink-us7.6send.com%3A443
 trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&sni=m.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20173.234.15.84%3A48994
