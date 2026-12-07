@@ -49,7 +49,6 @@ vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality
 vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20VLESS%20%7C%20www.zoom.us%3A443
 vless://b2af4dc1-7296-4d30-a76e-54c5a312e3bd@kp09bn7y.easyiran.org:8443?security=tls&type=ws&path=%2F&host=kp09bn7y.easyiran.org&sni=kp09bn7y.easyiran.org&fp=chrome&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%20kp09bn7y.easyiran.org%3A8443
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=raw#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%7C%20VLESS%20%7C%20150.95.109.109%3A2086
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&encryption=none#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%7C%20VLESS%20%7C%20150.95.109.109%3A2086
 vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&sni=150.95.109.109#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%7C%20VLESS%20%7C%20150.95.109.109%3A2086
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&type=ws&path=%2F&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20172.67.74.177%3A2083
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20assets2.plumstatic.com%3A443
