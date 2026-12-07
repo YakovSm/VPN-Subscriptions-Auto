@@ -42,9 +42,9 @@ vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d5f348390b201e86&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20VLESS%20%7C%20207.244.243.12%3A443
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20VLESS%20%7C%2057.129.131.200%3A4443
 vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&sni=57.129.131.200#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20VLESS%20%7C%2057.129.131.200%3A4443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=audio.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20audio.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20blob.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=dl.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20dl.plumstatic.com%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files.plumstatic.com&fp=chrome&encryption=none#Unknown%20%7C%20VLESS%20%7C%20files.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files2.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20files2.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=static.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20static.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@upload.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=upload.plumstatic.com&fp=chrome&encryption=none#Unknown%20%7C%20VLESS%20%7C%20upload.plumstatic.com%3A443
