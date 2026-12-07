@@ -1,6 +1,5 @@
 hysteria2://26a4d668-904e-4fe9-874c-66860c593549@at.alderfield.apruxdomain.xyz:443?sni=at.alderfield.apruxdomain.xyz#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%7C%20HYSTERIA2%20%7C%20at.alderfield.apruxdomain.xyz%3A443
 hysteria2://41edb44c8e@103.88.243.142:11592?sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20HYSTERIA2%20%7C%20103.88.243.142%3A11592
-trojan://2c366360-0333-4738-9423-6d5b378e3594@zhilegelian444.bpca2026.top:443?type=ws&security=tls&sni=zhilegelian444.bpca2026.top&path=/images&host=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20TROJAN%20%7C%20zhilegelian444.bpca2026.top%3A443
 vless://00000000-0000-0001-0000-000000000000@176.114.83.150:443?encryption=none&security=tls&sni=hmtbcefmiocemainqk.fcloudservices.site&fp=firefox&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20176.114.83.150%3A443
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=random#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20185.189.195.19%3A443
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=ktbglppbcjbtwbwidu.fcloudservices.site&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20185.189.195.19%3A443

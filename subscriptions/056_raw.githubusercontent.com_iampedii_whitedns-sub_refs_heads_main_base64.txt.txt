@@ -48,7 +48,6 @@ vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=audio.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20audio.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20blob.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@content.plumstatic.com:443?security=tls&type=ws&path=%2Fws&host=content.plumstatic.com&sni=content.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20content.plumstatic.com%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=data.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20data.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=dl.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20dl.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files2.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20files2.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@img2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=img2.plumstatic.com&fp=chrome#Unknown%20%7C%20VLESS%20%7C%20img2.plumstatic.com%3A443
