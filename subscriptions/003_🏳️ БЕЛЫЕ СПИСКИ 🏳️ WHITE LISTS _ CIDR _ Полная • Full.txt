@@ -1,5 +1,5 @@
 trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.229.9.95%3A443
-trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.229.9.95%3A443
+trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.229.9.95%3A443
 trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20TROJAN%20%7C%20185.229.9.95%3A443
 vless://11452268-24a0-4278-9595-70afb514093e@66.90.93.76:443?security=tls&sni=11452268.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%2066.90.93.76%3A443
 vless://11452268-24a0-4278-9595-70afb514093e@66.90.93.76:443?security=tls&sni=11452268.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%2066.90.93.76%3A443
