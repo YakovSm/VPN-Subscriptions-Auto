@@ -14,6 +14,9 @@ trojan://255c924c-1314-4084-9a9e-1d1a82a5cf49@us2.trojanvh.xyz:80?security=tls#%
 trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-fr1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20TROJAN%20%7C%20starlink-fr1.251313.xyz%3A443
 trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-in1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20%7C%20TROJAN%20%7C%20starlink-in1.251313.xyz%3A443
 trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-in2.251313.xyz:9009?security=tls&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B3%20India%20%7C%20TROJAN%20%7C%20starlink-in2.251313.xyz%3A9009
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr2.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TROJAN%20%7C%20starlink-kr2.251313.xyz%3A443
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr3.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TROJAN%20%7C%20starlink-kr3.251313.xyz%3A443
+trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-kr4.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20TROJAN%20%7C%20starlink-kr4.251313.xyz%3A443
 trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-sg8.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20starlink-sg8.6send.com%3A443
 trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us5.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TROJAN%20%7C%20starlink-us5.6send.com%3A443
 trojan://2tGvJsF7BayQpvr071fYtIYo@starlink-us6.6send.com:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20TROJAN%20%7C%20starlink-us6.6send.com%3A443
@@ -235,7 +238,6 @@ trojan://humanity@89.116.46.68:443?security=tls&sni=www.calmloud.com&type=ws&pat
 trojan://humanity@ip.myip2.qzz.io:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#Unknown%20%7C%20TROJAN%20%7C%20ip.myip2.qzz.io%3A443
 trojan://humanity@www.calmlunch.com:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#Unknown%20%7C%20TROJAN%20%7C%20www.calmlunch.com%3A443
 trojan://humanity@www.speedtest.org:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#Unknown%20%7C%20TROJAN%20%7C%20www.speedtest.org%3A443
-trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20%7C%20TROJAN%20%7C%20103.226.139.201%3A443
 trojan://iyinglong@18.140.67.76:443?security=tls#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%2018.140.67.76%3A443
 trojan://mainssh-ddoejfv14@95.179.254.136:443?security=tls&sni=frtgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TROJAN%20%7C%2095.179.254.136%3A443
 trojan://mainssh-niwrhf87@108.61.171.167:443?security=tls&sni=getgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20TROJAN%20%7C%20108.61.171.167%3A443
