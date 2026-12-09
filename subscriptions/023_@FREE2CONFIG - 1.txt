@@ -156,3 +156,4 @@ vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@77.239.109.24:443?encryption=none&f
 vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?encryption=none&fp=firefox&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&security=reality&sid=36f3c7&sni=kz.koteika3528.dev&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%7C%20VLESS%20%7C%205.180.27.134%3A443
 vless://faf6b8af-e741-4ef5-b1e2-25a3f413cc8e@188.72.112.1:443?encryption=none&security=tls&sni=cdnok.b2ai.top&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20188.72.112.1%3A443
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2053?encryption=none&security=tls&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%20191.217.215.228%3A2053
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?encryption=none&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=tcp#%F0%9F%87%B8%F0%9F%87%A8%20Seychelles%20%7C%20VLESS%20%7C%20nl.alpheratzz.org%3A8443
