@@ -123,7 +123,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.38.240.194:22224?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.187.80:22222?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20VLESS%20%7C%2015.224.187.80%3A22222
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.187.80:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20VLESS%20%7C%2015.224.187.80%3A22223
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.187.80:22224?encryption=none&security=none&type=tcp#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20VLESS%20%7C%2015.224.187.80%3A22224
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.200.67.55:22223?encryption=none&security=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20VLESS%20%7C%2051.200.67.55%3A22223
 vless://e7be1334-6a1d-47c0-8c9a-c7a5b8575499@147.182.183.207:443?mode=auto&path=/@Grizzlyvpn&security=reality&encryption=none&pbk=z--KbBlQtkBgTcrtdBJeGeCymIrLdaUDwkb44pAp6nY&fp=chrome&spx=/&type=xhttp&sni=yahoo.com&sid=4c#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20VLESS%20%7C%20147.182.183.207%3A443
 vless://e9979910-79d1-4621-a93c-b2a579c44ba7@172.67.65.158:8880?path=/Etb1L6YUdZFZuTOr?ed=2560&security=none&encryption=none&host=VngSuPpLY.IP-DdnS.com&type=ws#Unknown%20%7C%20VLESS%20%7C%20172.67.65.158%3A8880
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=data.plumstatic.com#Unknown%20%7C%20VLESS%20%7C%20data.plumstatic.com%3A443
