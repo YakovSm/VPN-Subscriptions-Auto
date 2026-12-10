@@ -54,7 +54,7 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337/?insecure=
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=127.0.0.1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20128.254.186.82%3A13337
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337/?insecure=1&sni=127.0.0.1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20uk-tube-01.stre4m.net%3A13337
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1&sni=127.0.0.1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20uk-tube-01.stre4m.net%3A13337
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#Unknown%20%7C%20HYSTERIA2%20%7C%20pl.alderfield.apruxdomain.xyz%3A443
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?sni=pl.alderfield.apruxdomain.xyz&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20HYSTERIA2%20%7C%20pl.alderfield.apruxdomain.xyz%3A443
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20HYSTERIA2%20%7C%20se-reserv.alderfield.apruxdomain.xyz%3A443
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443/?sni=docs.blog-forme.ru#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20HYSTERIA2%20%7C%20146.103.102.187%3A443
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru&path=%2f#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20HYSTERIA2%20%7C%20146.103.102.187%3A443
@@ -99,7 +99,7 @@ hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@35.181.166.40:443?insecure=1&sni=vpn-fr-002
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-ca-001.fastervpn.world:443/?insecure=1&sni=t.me#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%7C%20HYSTERIA2%20%7C%20vpn-ca-001.fastervpn.world%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-ca-001.fastervpn.world:443?insecure=1&sni=t.me#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%7C%20HYSTERIA2%20%7C%20vpn-ca-001.fastervpn.world%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?sni=vpn-fr-001.fastervpn.world&path=%2f&allow_insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20HYSTERIA2%20%7C%20vpn-fr-001.fastervpn.world%3A443
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?sni=vpn-hk-004.fastervpn.world&path=%2f&allow_insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20HYSTERIA2%20%7C%20vpn-hk-004.fastervpn.world%3A443
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?sni=vpn-hk-004.fastervpn.world&path=%2f&allow_insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20HYSTERIA2%20%7C%20vpn-hk-004.fastervpn.world%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-kr-003.fastervpn.world:443/?insecure=1&sni=vpn-kr-003.fastervpn.world#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20HYSTERIA2%20%7C%20vpn-kr-003.fastervpn.world%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-kr-003.fastervpn.world:443?insecure=1&sni=vpn-kr-003.fastervpn.world#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%7C%20HYSTERIA2%20%7C%20vpn-kr-003.fastervpn.world%3A443
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20HYSTERIA2%20%7C%20vpn-tw-002.fastervpn.world%3A443
