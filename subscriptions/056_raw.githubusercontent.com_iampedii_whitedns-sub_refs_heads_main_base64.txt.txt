@@ -14,7 +14,7 @@ hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%252
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20HYSTERIA2%20%7C%20129.225.181.46%3A8443
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20HYSTERIA2%20%7C%20129.225.181.46%3A8443
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%7C%20HYSTERIA2%20%7C%20129.225.181.46%3A8443
-trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20173.234.15.84%3A48994
+trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=173.234.15.84&allowInsecure=1&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20173.234.15.84%3A48994
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=free.free-host.store&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20free.free-host.store%3A443
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=m.youtube.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20free.free-host.store%3A443
 trojan://gkar06wxcx9xu4uw@free.free-host.store:443?sni=tiktok.com&allowInsecure=1&type=tcp&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20TROJAN%20%7C%20free.free-host.store%3A443
