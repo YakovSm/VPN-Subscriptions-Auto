@@ -1,7 +1,6 @@
 trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=tcp#Unknown%20%7C%20TROJAN%20%7C%20lingering-fire-1fe9.vpnetwork3567.workers.dev%3A443
 trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?type=tcp#Unknown%20%7C%20TROJAN%20%7C%20190.93.246.83%3A443
 trojan://e7TTceggMwUMg+aFN:F4@188.114.97.0:443?type=tcp#Unknown%20%7C%20TROJAN%20%7C%20188.114.97.0%3A443
-vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?encryption=none&security=tls&sni=aszbk-ru-78dc.my-fade.cloud&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20136.148.83.70%3A443
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?encryption=none&security=tls&sni=wccfu-ru-79dc.my-fade.cloud&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20136.148.83.71%3A443
 vless://018cc321-b683-400c-84df-9f94fc14e44f@45.86.158.111:443?encryption=none&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&security=reality&sid=aaf5efcafe9a1b1e&sni=c3f5cb9e.fi23.h1clayd.shop&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20VLESS%20%7C%2045.86.158.111%3A443
 vless://02b5a703-6ae2-4284-97ce-f2baadc0d96e@160.5.218.3:5011?encryption=none&fp=firefox&pbk=90wdYZIkjiIk0Nl6J-asjC7vTtqJfRsoWmCVHSv-xWU&security=reality&sid=b8d7b1c2ec587f1b&sni=eh.vk.com&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20VLESS%20%7C%20160.5.218.3%3A5011
