@@ -20,7 +20,7 @@ hysteria2://6f7a8009ecf6a12e10d03f9d88493c89@167.179.34.13:55443?insecure=1&sni=
 hysteria2://71rv8razg7dylovi@128.140.7.223:30000?security=tls&obfs=salamander&obfs-password=ovhugc2itg9w5jyx&insecure=0&sni=dash.mahdighofran.xyz#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20HYSTERIA2%20%7C%20128.140.7.223%3A30000
 hysteria2://74bec046f0004aa5bc280ecc4ab50465@216.73.157.142:443?security=tls&obfs=salamander&obfs-password=qrl-03E8Q6JaUlAkOPHXQBwN&insecure=0&sni=216.73.157.142#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20HYSTERIA2%20%7C%20216.73.157.142%3A443
 hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.198:14443/?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20HYSTERIA2%20%7C%205.175.236.198%3A14443
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@nl.angelinavpn.com:14443?sni=top8hs.online#Unknown%20%7C%20HYSTERIA2%20%7C%20nl.angelinavpn.com%3A14443
+hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@nl.angelinavpn.com:14443?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20HYSTERIA2%20%7C%20nl.angelinavpn.com%3A14443
 hysteria2://8674df07-56b3-43ea-b687-aef2b1a20137@31.76.22.210:443/?insecure=1&sni=crt.ultimagamest.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20HYSTERIA2%20%7C%2031.76.22.210%3A443
 hysteria2://8674df07-56b3-43ea-b687-aef2b1a20137@31.76.22.210:443?insecure=1&sni=crt.ultimagamest.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20HYSTERIA2%20%7C%2031.76.22.210%3A443
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?insecure=1&sni=off#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%7C%20HYSTERIA2%20%7C%20128.254.186.146%3A13337
